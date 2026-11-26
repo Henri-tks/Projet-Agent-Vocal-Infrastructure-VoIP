@@ -5,9 +5,9 @@
 ![Python](https://img.shields.io/badge/python-3.9+-yellow)
 
 ## 📋 Description
-Ce projet implémente un **agent standardiste IA** capable de gérer des flux audio en temps réel via des protocoles VoIP. L'infrastructure repose sur une architecture conteneurisée (Docker) exposant une API REST (FastAPI) pour l'interfaçage avec des fournisseurs de télécoms (ex: Twilio, Nexmo).
+Prototype (MVP) d'un webhook VoIP : une API REST (FastAPI) conteneurisée avec Docker, qui reçoit des appels entrants via un fournisseur de télécoms (ex : Twilio) et répond en TwiML.
 
-L'objectif est d'assurer un traitement **low-latency** des webhooks d'appels entrants et de servir des réponses TWIML (TwiML Voice Response) dynamiques.
+Projet d'apprentissage. C'est la base d'un futur agent vocal IA, qui n'est pas encore implémenté.
 
 ## 🚀 Stack Technique
 * **Core:** Python 3.9
